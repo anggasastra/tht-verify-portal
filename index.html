@@ -3,13 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="theme-color" content="#0C1F3D" />
+  <meta name="description" content="Portal resmi verifikasi keaslian Berita Acara & hasil uji tahanan isolasi (Megger Test), grounding, dan penangkal petir CV. Tri Hasta Tunggalindo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CV. Tri Hasta Tunggalindo" />
+  <meta property="og:title" content="Portal Verifikasi Dokumen Digital — CV. Tri Hasta Tunggalindo" />
+  <meta property="og:description" content="Cek keaslian Berita Acara & hasil pengujian Megger Test, Grounding, dan Penangkal Petir resmi CV. Tri Hasta Tunggalindo secara daring." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='4' y='4' width='92' height='92' rx='10' fill='%23FFFFFF' stroke='%230C1F3D' stroke-width='6'/%3E%3Cpath d='M50 16 L84 78 H16 Z' fill='none' stroke='%23EA4C1D' stroke-width='6' stroke-linejoin='round'/%3E%3Cpath d='M50 32 L63 54 L50 61 L37 54 Z' fill='none' stroke='%23EA4C1D' stroke-width='4.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <title>Portal Verifikasi Dokumen Digital — CV. Tri Hasta Tunggalindo</title>
   <style>
     :root {
-      --brand-navy: #1B365D;
-      --brand-blue: #0B5FA5;
-      --brand-red: #E03119;
+      --brand-navy: #0C1F3D;
+      --brand-navy-mid: #132E59;
+      --brand-blue: #1D4ED8;
+      --brand-red: #EA4C1D;
+      --brand-accent: #EA4C1D;
+      --brand-accent-hover: #D23E13;
       --ink-900: #0F172A;
       --ink-700: #334155;
       --ink-600: #475569;
@@ -17,7 +29,7 @@
       --ink-400: #94A3B8;
       --line-200: #E2E8F0;
       --line-100: #F1F5F9;
-      --bg-page: #F8FAFC;
+      --bg-page: #F4F6F9;
       --bg-soft: #F8FAFC;
       --white: #FFFFFF;
       --ok-700: #047857;
@@ -35,9 +47,9 @@
       --radius-lg: 14px;
       --radius-md: 10px;
       --radius-sm: 8px;
-      --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -12px rgba(15, 23, 42, 0.07);
-      --shadow-hero: 0 2px 4px rgba(15, 23, 42, 0.04), 0 16px 36px -14px rgba(15, 23, 42, 0.10);
-      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --shadow-card: 0 1px 2px rgba(12, 31, 61, 0.04), 0 8px 24px -12px rgba(12, 31, 61, 0.08);
+      --shadow-hero: 0 4px 10px rgba(12, 31, 61, 0.06), 0 18px 38px -16px rgba(12, 31, 61, 0.14);
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
 
@@ -54,11 +66,11 @@
       flex-direction: column;
     }
 
-    /* Subtle top brand accent bar */
+    /* Subtle top brand accent bar (Selaras Executive Navy + Oranye-Merah) */
     .brand-accent-bar {
-      height: 3px;
+      height: 3.5px;
       width: 100%;
-      background: linear-gradient(90deg, var(--brand-red) 0%, var(--brand-red) 18%, var(--brand-blue) 18%, var(--brand-navy) 100%);
+      background: linear-gradient(90deg, var(--brand-accent) 0%, var(--brand-accent) 22%, var(--brand-navy-mid) 22%, var(--brand-navy) 100%);
     }
 
     /* Minimalist Sticky Topbar */
@@ -743,27 +755,96 @@
       background: var(--brand-navy);
       color: var(--white);
     }
-    .btn-primary:hover { background: #132847; transform: translateY(-1px); }
+    .btn-primary:hover { background: var(--brand-navy-mid); transform: translateY(-1px); }
+    .btn-accent {
+      background: var(--brand-accent);
+      color: var(--white);
+      box-shadow: 0 6px 16px -6px rgba(234, 76, 29, 0.5);
+    }
+    .btn-accent:hover { background: var(--brand-accent-hover); transform: translateY(-1px); }
+    .btn-wa {
+      background: #16A34A;
+      color: var(--white);
+    }
+    .btn-wa:hover { background: #15803D; transform: translateY(-1px); }
     .btn-outline {
       background: var(--white);
       color: var(--ink-700);
       border: 1px solid #CBD5E1;
     }
-    .btn-outline:hover { background: var(--bg-soft); border-color: var(--ink-900); color: var(--ink-900); }
+    .btn-outline:hover { background: var(--bg-soft); border-color: var(--brand-navy); color: var(--brand-navy); }
     .btn-ghost {
       background: transparent;
-      color: var(--brand-blue);
+      color: var(--brand-navy);
       padding: 8px 12px;
     }
-    .btn-ghost:hover { background: #EFF6FF; }
+    .btn-ghost:hover { background: #EEF2F7; }
 
-    /* Minimalist Landing View */
+    /* Filter Status Chips di Tabel Megger */
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex: 1;
+    }
+    .status-filter-chips {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .sf-chip {
+      border: 1px solid var(--line-200);
+      background: var(--bg-soft);
+      color: var(--ink-600);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+    .sf-chip:hover { border-color: var(--brand-navy); color: var(--brand-navy); }
+    .sf-chip.is-active {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: var(--white);
+    }
+    .sf-chip.sf-ok.is-active { background: var(--ok-600); border-color: var(--ok-600); }
+    .sf-chip.sf-no.is-active { background: var(--err-600); border-color: var(--err-600); }
+
+    /* Executive Navy Landing Card */
     .landing-card {
       background: var(--white);
       border: 1px solid var(--line-200);
       border-radius: var(--radius-xl);
-      padding: 36px 32px;
+      overflow: hidden;
       box-shadow: var(--shadow-hero);
+    }
+    .landing-hero {
+      position: relative;
+      padding: 34px 32px 30px;
+      background:
+        radial-gradient(circle at 8% 20%, rgba(234, 76, 29, 0.24) 0%, rgba(12, 31, 61, 0) 48%),
+        linear-gradient(145deg, var(--brand-navy) 0%, var(--brand-navy-mid) 100%);
+      color: var(--white);
+      overflow: hidden;
+    }
+    .landing-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+    .landing-hero > * { position: relative; z-index: 1; }
+    .landing-body {
+      padding: 26px 32px 32px;
     }
     .landing-kicker {
       display: inline-flex;
@@ -772,11 +853,11 @@
       font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.7px;
-      color: var(--brand-blue);
-      background: #EFF6FF;
-      border: 1px solid #DBEAFE;
-      padding: 4px 11px;
+      letter-spacing: 0.9px;
+      color: #FDBA9B;
+      background: rgba(234, 76, 29, 0.16);
+      border: 1px solid rgba(234, 76, 29, 0.38);
+      padding: 4px 12px;
       border-radius: 999px;
       margin-bottom: 14px;
     }
@@ -785,16 +866,17 @@
       font-size: 26px;
       font-weight: 800;
       letter-spacing: -0.025em;
-      color: var(--ink-900);
-      line-height: 1.25;
+      color: var(--white);
+      line-height: 1.24;
     }
     .landing-desc {
-      margin: 10px 0 24px;
-      font-size: 14.5px;
-      color: var(--ink-600);
-      max-width: 620px;
+      margin: 10px 0 0;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.84);
+      max-width: 640px;
       line-height: 1.65;
     }
+    .landing-desc strong { color: var(--white); }
     .input-row {
       display: flex;
       gap: 10px;
@@ -814,8 +896,8 @@
       transition: all 0.15s ease;
     }
     .landing-input:focus {
-      border-color: var(--brand-blue);
-      box-shadow: 0 0 0 3px rgba(11, 95, 165, 0.12);
+      border-color: var(--brand-navy);
+      box-shadow: 0 0 0 3px rgba(12, 31, 61, 0.12);
     }
     .err-box {
       display: none;
@@ -832,8 +914,8 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 14px;
-      margin-top: 28px;
-      padding-top: 24px;
+      margin-top: 24px;
+      padding-top: 22px;
       border-top: 1px solid var(--line-100);
     }
     .step-item {
@@ -843,8 +925,8 @@
       width: 26px;
       height: 26px;
       border-radius: 8px;
-      background: var(--line-100);
-      color: var(--brand-navy);
+      background: #FFF1EC;
+      color: var(--brand-accent);
       font-size: 12px;
       font-weight: 800;
       display: inline-flex;
@@ -855,13 +937,103 @@
     .step-title {
       font-size: 13.5px;
       font-weight: 700;
-      color: var(--ink-900);
+      color: var(--brand-navy);
       margin-bottom: 4px;
     }
     .step-text {
       font-size: 12.5px;
       color: var(--ink-500);
       line-height: 1.55;
+    }
+
+    /* Modal Scanner QR Kamera */
+    .qr-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(12, 31, 61, 0.72);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .qr-modal.is-open { display: flex; }
+    .qr-modal-box {
+      width: 100%;
+      max-width: 440px;
+      background: var(--white);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .qr-modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 18px;
+      background: var(--brand-navy);
+      color: var(--white);
+    }
+    .qr-modal-title { font-size: 14.5px; font-weight: 800; }
+    .qr-modal-close {
+      width: 30px;
+      height: 30px;
+      border: none;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .qr-modal-close:hover { background: rgba(255, 255, 255, 0.25); }
+    .qr-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #081326;
+      overflow: hidden;
+    }
+    .qr-stage video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .qr-reticle {
+      position: absolute;
+      inset: 50% auto auto 50%;
+      width: 62%;
+      aspect-ratio: 1 / 1;
+      transform: translate(-50%, -50%);
+      border: 2.5px solid var(--brand-accent);
+      border-radius: 14px;
+      box-shadow: 0 0 0 999px rgba(8, 19, 38, 0.45);
+      pointer-events: none;
+    }
+    .qr-modal-foot {
+      padding: 14px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .qr-status {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-600);
+      text-align: center;
+    }
+    .qr-modal-actions {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* Kop Cetak Resmi Khusus @media print */
+    .print-proof-header {
+      display: none;
     }
 
     /* Elegant Corporate Footer */
@@ -883,8 +1055,8 @@
       color: var(--ink-500);
     }
     .footer-co {
-      font-weight: 700;
-      color: var(--ink-900);
+      font-weight: 800;
+      color: var(--brand-navy);
       font-size: 13px;
     }
     .footer-addr {
@@ -903,7 +1075,7 @@
       font-weight: 600;
       transition: color 0.15s ease;
     }
-    .footer-links a:hover { color: var(--brand-blue); }
+    .footer-links a:hover { color: var(--brand-accent); }
 
     /* Toast */
     .toast {
@@ -911,13 +1083,13 @@
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%) translateY(20px);
-      background: var(--ink-900);
+      background: var(--brand-navy);
       color: var(--white);
       padding: 10px 18px;
       border-radius: 999px;
       font-size: 12.5px;
       font-weight: 600;
-      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+      box-shadow: 0 10px 25px rgba(12, 31, 61, 0.3);
       opacity: 0;
       pointer-events: none;
       transition: all 0.25s ease;
@@ -937,7 +1109,8 @@
       .topbar-inner { padding: 11px 14px; }
       .container { margin-top: 18px; padding: 0 14px; gap: 14px; }
       .pill-live { display: none; }
-      .landing-card { padding: 24px 18px; }
+      .landing-hero { padding: 24px 18px 22px; }
+      .landing-body { padding: 20px 18px 24px; }
       .landing-title { font-size: 21px; }
       .status-banner, .card { padding: 18px 16px; border-radius: 14px; }
       .status-title { font-size: 17.5px; }
@@ -948,14 +1121,41 @@
       .btn { width: 100%; }
     }
 
-    /* Print */
+    /* Print Bukti Verifikasi A4 Bersih */
+    @page {
+      size: A4 portrait;
+      margin: 12mm;
+      @top-left { content: none; }
+      @top-center { content: none; }
+      @top-right { content: none; }
+      @bottom-left { content: none; }
+      @bottom-center { content: none; }
+      @bottom-right { content: none; }
+    }
     @media print {
       * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-      body { background: var(--white); }
-      .topbar { position: static; border-bottom: 1px solid #cbd5e1; }
-      .container { margin-top: 14px; }
-      .actions, #landing-view, .demo-bar, .table-toolbar, .btn-mini-copy, .toast, .top-actions { display: none !important; }
-      .card, .status-banner, .kpi-card { box-shadow: none; break-inside: avoid; }
+      body { background: var(--white); font-size: 11px; }
+      .brand-accent-bar, .topbar, .actions, #landing-view, #loading-view, .demo-bar, .table-toolbar, .btn-mini-copy, .toast, .qr-modal { display: none !important; }
+      .print-proof-header {
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 16px;
+        background: var(--brand-navy) !important;
+        color: var(--white) !important;
+        border-radius: 10px;
+        border-bottom: 3px solid var(--brand-accent) !important;
+        margin-bottom: 12px;
+      }
+      .print-proof-title { font-size: 13px; font-weight: 800; letter-spacing: 0.03em; }
+      .print-proof-sub { font-size: 10px; color: rgba(255, 255, 255, 0.82); margin-top: 2px; }
+      .print-proof-right { text-align: right; font-size: 9.5px; color: rgba(255, 255, 255, 0.85); }
+      .container { margin: 0 auto !important; padding: 0 !important; max-width: 100% !important; gap: 11px !important; }
+      .card, .status-banner, .kpi-card, .grp-block, .sig-card { box-shadow: none !important; break-inside: avoid !important; page-break-inside: avoid !important; }
+      .status-banner, .card { padding: 14px 16px !important; border-radius: 10px !important; }
+      .kpi-card { padding: 10px 12px !important; }
+      .site-footer { border-top: 1px solid #cbd5e1; padding: 10px 0 0; margin-top: 12px; }
     }
   </style>
 </head>
@@ -992,6 +1192,18 @@
     </div>
 
     <div id="result-view" style="display:none;flex-direction:column;gap:18px;">
+      <!-- Kop Cetak Resmi Bukti Verifikasi (Muncul hanya saat Cetak / Save PDF) -->
+      <div class="print-proof-header">
+        <div>
+          <div class="print-proof-title" id="print-co-name">CV. TRI HASTA TUNGGALINDO</div>
+          <div class="print-proof-sub">BUKTI VERIFIKASI DOKUMEN DIGITAL &bull; BERITA ACARA &amp; UJI MEGGER</div>
+        </div>
+        <div class="print-proof-right">
+          <div id="print-proof-url">trihastatunggalindo.vercel.app/verify</div>
+          <div id="print-proof-time"></div>
+        </div>
+      </div>
+
       <!-- Status Verification Hero -->
       <div id="status-banner" class="status-banner valid">
         <div class="status-top">
@@ -1062,11 +1274,18 @@
           <span class="card-pill" id="megger-count-pill">0 Jalur Diuji</span>
         </div>
         <div class="table-toolbar" id="megger-toolbar" style="display:none;">
-          <div class="search-box">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="text" id="megger-filter-inp" placeholder="Cari grup, titik ukur, atau kabel..." />
+          <div class="toolbar-left">
+            <div class="search-box">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="text" id="megger-filter-inp" placeholder="Cari grup, titik ukur, atau kabel..." />
+            </div>
+            <div class="status-filter-chips" id="megger-status-chips" role="group" aria-label="Filter status kelulusan">
+              <button type="button" class="sf-chip is-active" data-status-filter="all">Semua</button>
+              <button type="button" class="sf-chip sf-ok" data-status-filter="pass">Lulus</button>
+              <button type="button" class="sf-chip sf-no" data-status-filter="fail">Tidak Lulus</button>
+            </div>
           </div>
-          <span id="megger-filter-info" style="font-size:12px;color:#64748b;font-weight:500;"></span>
+          <span id="megger-filter-info" style="font-size:12px;color:#64748b;font-weight:600;"></span>
         </div>
         <div class="grp-list" id="megger-groups-wrap" style="display:none;"></div>
         <div class="table-wrap" id="megger-table-wrap">
@@ -1154,7 +1373,11 @@
         <div class="actions-group">
           <button type="button" class="btn btn-outline" id="btn-copy-link">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            Salin Link Verifikasi
+            Salin Link
+          </button>
+          <button type="button" class="btn btn-wa" id="btn-share-wa">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41ZM12.07 21.78h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.87-9.87 9.87Z"/></svg>
+            Bagikan WA
           </button>
           <button type="button" class="btn btn-primary" onclick="window.print()">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
@@ -1164,45 +1387,53 @@
       </div>
     </div>
 
-    <!-- Landing View -->
+    <!-- Landing View (Executive Navy Header + Form Verifikasi) -->
     <section id="landing-view" class="landing-card" style="display:none;">
-      <div class="landing-kicker">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-        Verifikasi Keaslian Dokumen
-      </div>
-      <h1 class="landing-title">Cek Keaslian Berita Acara &amp; Hasil Uji Megger</h1>
-      <p class="landing-desc">
-        Pindai <strong>QR Code</strong> pada Berita Acara untuk melihat rincian hasil pengujian secara langsung, atau masukkan Nomor Berita Acara / tautan verifikasi pada kolom di bawah ini.
-      </p>
-
-      <div class="input-row">
-        <input type="text" id="manual-code-inp" class="landing-input" placeholder="Masukkan Nomor Berita Acara (contoh: 001/BA-MEGGER/MEP/XII/2026) atau tempel URL QR..." />
-        <button type="button" class="btn btn-primary" id="btn-manual-verify">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-          Verifikasi
-        </button>
-      </div>
-      <div style="margin-top:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
-        <span style="font-size:12px;color:#64748b;">Mendukung Berita Acara Megger Test, Grounding, &amp; Penangkal Petir.</span>
-        <button type="button" class="btn btn-ghost" id="btn-load-demo" style="font-size:12.5px;">Lihat Contoh Dokumen &rarr;</button>
-      </div>
-      <div id="landing-err" class="err-box"></div>
-
-      <div class="steps-grid">
-        <div class="step-item">
-          <div class="step-num">01</div>
-          <div class="step-title">Pindai QR Code</div>
-          <div class="step-text">Arahkan kamera ponsel ke QR Code resmi yang tercetak pada Berita Acara.</div>
+      <div class="landing-hero">
+        <div class="landing-kicker">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          Verifikasi Keaslian Dokumen Resmi
         </div>
-        <div class="step-item">
-          <div class="step-num">02</div>
-          <div class="step-title">Validasi Otomatis</div>
-          <div class="step-text">Sistem memeriksa kode integritas digital untuk memastikan dokumen asli dan tidak diubah.</div>
+        <h1 class="landing-title">Cek Keaslian Berita Acara &amp; Hasil Uji Megger</h1>
+        <p class="landing-desc">
+          Pindai <strong>QR Code</strong> langsung lewat kamera, atau masukkan <strong>Nomor Berita Acara</strong>, <strong>Nomor Laporan Megger</strong>, maupun <strong>Kode Integritas</strong> pada kolom di bawah ini.
+        </p>
+      </div>
+
+      <div class="landing-body">
+        <div class="input-row">
+          <input type="text" id="manual-code-inp" class="landing-input" placeholder="Nomor BA, Nomor Megger, Kode Integritas, atau URL QR..." />
+          <button type="button" class="btn btn-accent" id="btn-manual-verify">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Verifikasi
+          </button>
+          <button type="button" class="btn btn-primary" id="btn-open-scanner">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="10" height="10" rx="1"/></svg>
+            Scan QR Kamera
+          </button>
         </div>
-        <div class="step-item">
-          <div class="step-num">03</div>
-          <div class="step-title">Cocokkan &amp; Simpan</div>
-          <div class="step-text">Cocokkan hasil ukur tahanan isolasi (M&Omega;), grounding, serta cetak bukti verifikasi.</div>
+        <div style="margin-top:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+          <span style="font-size:12px;color:#64748b;">Mendukung Berita Acara Megger Test, Grounding, &amp; Penangkal Petir.</span>
+          <button type="button" class="btn btn-ghost" id="btn-load-demo" style="font-size:12.5px;">Lihat Contoh Dokumen &rarr;</button>
+        </div>
+        <div id="landing-err" class="err-box"></div>
+
+        <div class="steps-grid">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <div class="step-title">Pindai QR atau Ketik Nomor</div>
+            <div class="step-text">Gunakan tombol Scan QR Kamera atau masukkan Nomor BA / Nomor Megger / Kode Integritas.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <div class="step-title">Validasi Integritas Digital</div>
+            <div class="step-text">Sistem mencocokkan tanda tangan kriptografi untuk memastikan dokumen asli dan tidak diubah.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <div class="step-title">Filter, Bagikan &amp; Cetak</div>
+            <div class="step-text">Filter status kelulusan per titik ukur, bagikan tautan via WhatsApp, atau cetak bukti A4.</div>
+          </div>
         </div>
       </div>
     </section>
@@ -1228,6 +1459,30 @@
     </div>
   </footer>
 
+  <!-- Modal Pemindai QR Kamera -->
+  <div id="qr-scanner-modal" class="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+    <div class="qr-modal-box">
+      <div class="qr-modal-head">
+        <div class="qr-modal-title" id="qr-modal-title">Pindai QR Code Berita Acara</div>
+        <button type="button" class="qr-modal-close" id="btn-close-scanner" aria-label="Tutup pemindai">&times;</button>
+      </div>
+      <div class="qr-stage">
+        <video id="qr-video" playsinline muted></video>
+        <div class="qr-reticle" aria-hidden="true"></div>
+      </div>
+      <div class="qr-modal-foot">
+        <div class="qr-status" id="qr-status">Menyiapkan kamera...</div>
+        <div class="qr-modal-actions">
+          <label class="btn btn-outline" style="padding:8px 14px;font-size:12.5px;cursor:pointer;">
+            Pilih Gambar QR
+            <input type="file" id="qr-file-inp" accept="image/*" style="display:none;" />
+          </label>
+          <button type="button" class="btn btn-outline" id="btn-cancel-scanner" style="padding:8px 14px;font-size:12.5px;">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="./config.js"></script>
@@ -1237,6 +1492,10 @@
       var currentMeggerGroups = [];
       var currentIs3P = false;
       var currentSig = '';
+      var currentStatusFilter = 'all';
+      var currentDocData = null;
+      var currentDocId = '';
+      var currentIsDemo = false;
 
       function esc(s) {
         return String(s == null ? '' : s)
@@ -1336,8 +1595,24 @@
         return m ? parseFloat(m[0]) : null;
       }
 
-      function renderMeggerTable(filterQuery) {
-        var q = String(filterQuery || '').trim().toLowerCase();
+      function isStatusPass(st) {
+        var up = String(st || '').toUpperCase();
+        return up === 'LULUS' || up === 'OK' || up === 'LAYAK';
+      }
+      function isStatusFail(st) {
+        var up = String(st || '').toUpperCase();
+        return up.indexOf('TIDAK') > -1 || up === 'GAGAL' || up === 'FAIL';
+      }
+      function matchesStatusFilter(st, sf) {
+        if (sf === 'pass') return isStatusPass(st);
+        if (sf === 'fail') return isStatusFail(st);
+        return true;
+      }
+
+      function renderMeggerTable(filterQuery, statusFilter) {
+        var q = String(filterQuery != null ? filterQuery : (document.getElementById('megger-filter-inp').value || '')).trim().toLowerCase();
+        var sf = statusFilter || currentStatusFilter || 'all';
+        var isFiltered = !!(q || sf !== 'all');
         var grpWrap = document.getElementById('megger-groups-wrap');
         var tblWrap = document.getElementById('megger-table-wrap');
         var infoEl = document.getElementById('megger-filter-info');
@@ -1357,16 +1632,17 @@
             var matchedPts = [];
             pts.forEach(function (pt, pi) {
               var pHay = [pt[0], pt[1], pt[2]].join(' ').toLowerCase();
-              if (grpMatched || pHay.indexOf(q) > -1) matchedPts.push({ idx: pi + 1, pt: pt });
+              if ((grpMatched || pHay.indexOf(q) > -1) && matchesStatusFilter(pt[2], sf)) {
+                matchedPts.push({ idx: pi + 1, pt: pt });
+              }
             });
-            if (!matchedPts.length && !grpMatched) return;
+            if (!matchedPts.length && (sf !== 'all' || !grpMatched)) return;
             shownGrps++;
             shownPts += matchedPts.length;
             var failCnt = 0, passCnt = 0;
             pts.forEach(function (pt) {
-              var up = String(pt[2] || '').toUpperCase();
-              if (up.indexOf('TIDAK') > -1 || up === 'GAGAL') failCnt++;
-              else if (up === 'LULUS' || up === 'OK') passCnt++;
+              if (isStatusFail(pt[2])) failCnt++;
+              else if (isStatusPass(pt[2])) passCnt++;
             });
             var grpSt = failCnt ? 'TIDAK LULUS' : (passCnt ? 'LULUS' : '-');
             var rowsHtml = matchedPts.length ? matchedPts.map(function (item) {
@@ -1379,7 +1655,7 @@
                 '<td class="tc num" style="width:130px;">' + esc(valTxt) + '</td>' +
                 '<td class="tc" style="width:135px;">' + statusPill(p[2]) + '</td>' +
               '</tr>';
-            }).join('') : '<tr><td colspan="4" class="tc" style="color:#64748b;padding:14px;">Belum ada titik ukur pada grup ini.</td></tr>';
+            }).join('') : '<tr><td colspan="4" class="tc" style="color:#64748b;padding:14px;">Belum ada titik ukur yang cocok pada grup ini.</td></tr>';
 
             html.push(
               '<div class="grp-block">' +
@@ -1403,9 +1679,9 @@
               '</div>'
             );
           });
-          grpWrap.innerHTML = html.length ? html.join('') : '<div style="text-align:center;color:#64748b;padding:24px;border:1px solid var(--line-200);border-radius:10px;">Tidak ada grup atau titik pengukuran yang cocok.</div>';
+          grpWrap.innerHTML = html.length ? html.join('') : '<div style="text-align:center;color:#64748b;padding:24px;border:1px solid var(--line-200);border-radius:10px;">Tidak ada grup atau titik pengukuran yang cocok dengan filter.</div>';
           if (infoEl) {
-            infoEl.textContent = q ? ('Menampilkan ' + shownPts + ' dari ' + totalPts + ' titik (' + shownGrps + ' grup)') : '';
+            infoEl.textContent = isFiltered ? ('Menampilkan ' + shownPts + ' dari ' + totalPts + ' titik (' + shownGrps + ' grup)') : '';
           }
           return;
         }
@@ -1416,7 +1692,9 @@
         for (var i = 0; i < currentMeggerRows.length; i++) {
           var r = currentMeggerRows[i];
           var hay = [r[0], r[1], r[5]].join(' ').toLowerCase();
-          if (!q || hay.indexOf(q) > -1) filtered.push({ idx: i + 1, row: r });
+          if ((!q || hay.indexOf(q) > -1) && matchesStatusFilter(r[5], sf)) {
+            filtered.push({ idx: i + 1, row: r });
+          }
         }
 
         var thead = currentIs3P
@@ -1434,18 +1712,21 @@
             '<td class="tc num">' + esc(r[4] || '-') + '</td>' +
             '<td class="tc">' + statusPill(r[5]) + '</td>' +
           '</tr>';
-        }).join('') : '<tr><td colspan="7" class="tc" style="color:#64748b;padding:18px;">Tidak ada baris pengujian yang cocok.</td></tr>';
+        }).join('') : '<tr><td colspan="7" class="tc" style="color:#64748b;padding:18px;">Tidak ada baris pengujian yang cocok dengan filter.</td></tr>';
 
         document.getElementById('megger-table').innerHTML = thead + '<tbody>' + tbody + '</tbody>';
         if (infoEl) {
-          infoEl.textContent = q ? ('Menampilkan ' + filtered.length + ' dari ' + currentMeggerRows.length + ' jalur') : '';
+          infoEl.textContent = isFiltered ? ('Menampilkan ' + filtered.length + ' dari ' + currentMeggerRows.length + ' jalur') : '';
         }
       }
 
-      function renderData(d, isDemo) {
+      function renderData(d, isDemo, docId) {
         var expected = calcVerifySig(d);
         var isValid = !!(d.sig && d.sig === expected);
         currentSig = d.sig || '';
+        currentDocData = d;
+        currentIsDemo = !!isDemo;
+        currentDocId = docId || '';
 
         document.getElementById('demo-bar').style.display = isDemo ? 'flex' : 'none';
         document.getElementById('landing-view').style.display = 'none';
@@ -1453,6 +1734,8 @@
 
         if (d.co) {
           document.getElementById('top-company').textContent = d.co;
+          var pCo = document.getElementById('print-co-name');
+          if (pCo) pCo.textContent = d.co;
           document.title = 'Verifikasi ' + (d.ba || 'Dokumen') + ' — ' + d.co;
         }
         if (d.tg) document.getElementById('top-tagline').textContent = d.tg;
@@ -1622,15 +1905,31 @@
           noteCard.style.display = 'none';
         }
 
+        var pTime = document.getElementById('print-proof-time');
+        var vTs = document.getElementById('verify-timestamp');
+        if (pTime && vTs) pTime.textContent = vTs.textContent;
+        var pUrl = document.getElementById('print-proof-url');
+        if (pUrl) pUrl.textContent = window.location.host ? (window.location.host + window.location.pathname) : 'trihastatunggalindo.vercel.app/verify';
+
         currentMeggerGroups = groups;
         currentMeggerRows = rows;
         currentIs3P = String(d.ph || '').indexOf('3') > -1;
+        currentStatusFilter = 'all';
+        var failTotal = Math.max(0, totalChecked - passCount);
+        var chips = document.querySelectorAll('#megger-status-chips .sf-chip');
+        for (var ci = 0; ci < chips.length; ci++) {
+          var sfKey = chips[ci].getAttribute('data-status-filter');
+          chips[ci].classList.toggle('is-active', sfKey === 'all');
+          if (sfKey === 'all') chips[ci].textContent = 'Semua (' + totalItems + ')';
+          else if (sfKey === 'pass') chips[ci].textContent = 'Lulus (' + passCount + ')';
+          else if (sfKey === 'fail') chips[ci].textContent = 'Tidak Lulus (' + failTotal + ')';
+        }
         document.getElementById('megger-count-pill').textContent = groups.length ? (groups.length + ' Grup (' + totalItems + ' Titik)') : (rows.length + ' Jalur Diuji');
         var toolbar = document.getElementById('megger-toolbar');
         var filterInp = document.getElementById('megger-filter-inp');
         filterInp.value = '';
-        toolbar.style.display = (groups.length > 1 || totalItems > 5) ? 'flex' : 'none';
-        renderMeggerTable('');
+        toolbar.style.display = totalItems > 0 ? 'flex' : 'none';
+        renderMeggerTable('', 'all');
 
         var gndCard = document.getElementById('grounding-card');
         if (gndCount) {
@@ -1669,6 +1968,14 @@
         return String(raw || '').trim().toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 64);
       }
 
+      function syncUrlWithDocId(docId) {
+        if (!docId || !window.history || !window.history.replaceState) return;
+        try {
+          var target = window.location.pathname + '?id=' + encodeURIComponent(docId);
+          window.history.replaceState(null, '', target);
+        } catch (e) {}
+      }
+
       async function fetchFromSupabase(idOrBa) {
         var cfg = window.PORTAL_CONFIG || {};
         var sbUrl = String(cfg.supabaseUrl || '').trim().replace(/\/+$/, '');
@@ -1676,22 +1983,37 @@
         if (!sbUrl || !sbKey) {
           return { ok: false, error: 'Portal belum terhubung ke Supabase (isi supabaseUrl & supabaseAnonKey di verify-portal/config.js).' };
         }
-        var slug = toDocSlug(idOrBa);
+        var raw = String(idOrBa || '').trim();
+        var slug = toDocSlug(raw);
+        var headers = {
+          'apikey': sbKey,
+          'Authorization': 'Bearer ' + sbKey,
+          'Accept': 'application/json'
+        };
         try {
-          var endpoint = sbUrl + '/rest/v1/megger_verifications?id=eq.' + encodeURIComponent(slug) + '&select=payload,updated_at&limit=1';
-          var res = await fetch(endpoint, {
-            headers: {
-              'apikey': sbKey,
-              'Authorization': 'Bearer ' + sbKey,
-              'Accept': 'application/json'
-            }
-          });
+          /* Pencarian 1: Exact match pada Primary Key id */
+          var ep1 = sbUrl + '/rest/v1/megger_verifications?id=eq.' + encodeURIComponent(slug) + '&select=id,payload,updated_at&limit=1';
+          var res = await fetch(ep1, { headers: headers });
           if (!res.ok) return { ok: false, error: 'Gagal menghubungi server verifikasi (HTTP ' + res.status + ').' };
           var rows = await res.json();
-          if (!Array.isArray(rows) || !rows.length || !rows[0].payload) {
-            return { ok: false, error: 'Dokumen dengan kode "' + idOrBa + '" tidak ditemukan di database verifikasi.' };
+
+          /* Pencarian 2: Multi-kolom (Nomor BA, Nomor Laporan Megger, atau Kode Integritas sig) */
+          if (!Array.isArray(rows) || !rows.length) {
+            var safeQ = raw.replace(/[(),"']/g, '').trim();
+            if (safeQ) {
+              var orFilter = 'or=(ba_number.ilike.*' + safeQ + '*,megger_number.ilike.*' + safeQ + '*,sig.ilike.' + safeQ + ')';
+              var ep2 = sbUrl + '/rest/v1/megger_verifications?' + encodeURI(orFilter) + '&select=id,payload,updated_at&order=updated_at.desc&limit=1';
+              var res2 = await fetch(ep2, { headers: headers });
+              if (res2.ok) rows = await res2.json();
+            }
           }
-          renderData(rows[0].payload, false);
+
+          if (!Array.isArray(rows) || !rows.length || !rows[0].payload) {
+            return { ok: false, error: 'Dokumen dengan nomor/kode "' + raw + '" tidak ditemukan di database verifikasi.' };
+          }
+          var foundId = rows[0].id || slug;
+          syncUrlWithDocId(foundId);
+          renderData(rows[0].payload, false, foundId);
           return { ok: true };
         } catch (e) {
           return { ok: false, error: 'Koneksi ke server verifikasi gagal. Periksa jaringan internet Anda.' };
@@ -1804,13 +2126,35 @@
         if (e.key === 'Enter') handleManualVerify();
       });
       document.getElementById('megger-filter-inp').addEventListener('input', function (e) {
-        renderMeggerTable(e.target.value);
+        renderMeggerTable(e.target.value, currentStatusFilter);
       });
+      var statusChips = document.querySelectorAll('#megger-status-chips .sf-chip');
+      for (var sc = 0; sc < statusChips.length; sc++) {
+        statusChips[sc].addEventListener('click', function () {
+          currentStatusFilter = this.getAttribute('data-status-filter') || 'all';
+          for (var j = 0; j < statusChips.length; j++) {
+            statusChips[j].classList.toggle('is-active', statusChips[j] === this);
+          }
+          renderMeggerTable(document.getElementById('megger-filter-inp').value, currentStatusFilter);
+        });
+      }
       document.getElementById('btn-copy-sig').addEventListener('click', function () {
         if (currentSig) copyText(currentSig, 'Kode verifikasi disalin!');
       });
       document.getElementById('btn-copy-link').addEventListener('click', function () {
         copyText(window.location.href, 'Link verifikasi disalin!');
+      });
+      document.getElementById('btn-share-wa').addEventListener('click', function () {
+        var d = currentDocData || {};
+        var lines = [
+          '*Verifikasi Dokumen Digital — ' + (d.co || 'CV. Tri Hasta Tunggalindo') + '*',
+          'Nomor BA: ' + (d.ba || '-'),
+          d.loc ? ('Lokasi: ' + d.loc) : '',
+          'Status: ' + (d.cat || d.ok || 'Terverifikasi'),
+          currentSig ? ('Kode Integritas: ' + currentSig) : '',
+          'Link Verifikasi: ' + window.location.href
+        ].filter(Boolean).join('\n');
+        window.open('https://wa.me/?text=' + encodeURIComponent(lines), '_blank', 'noopener');
       });
       document.getElementById('btn-exit-demo').addEventListener('click', function () {
         document.getElementById('demo-bar').style.display = 'none';
@@ -1819,6 +2163,135 @@
         document.getElementById('top-company').textContent = 'CV. TRI HASTA TUNGGALINDO';
         document.getElementById('top-tagline').textContent = 'Portal Verifikasi Digital \u2022 Berita Acara & Uji Megger';
         document.title = 'Portal Verifikasi Dokumen Digital — CV. Tri Hasta Tunggalindo';
+      });
+
+      /* Pemindai QR Kamera + Fallback Gambar QR (BarcodeDetector + jsQR on-demand) */
+      var qrModal = document.getElementById('qr-scanner-modal');
+      var qrVideo = document.getElementById('qr-video');
+      var qrStatus = document.getElementById('qr-status');
+      var qrStream = null;
+      var qrRaf = 0;
+      var qrCanvas = document.createElement('canvas');
+      var qrCtx = qrCanvas.getContext('2d', { willReadFrequently: true });
+      var qrDetector = null;
+
+      function ensureJsQR() {
+        if (window.jsQR) return Promise.resolve(window.jsQR);
+        return new Promise(function (resolve) {
+          var s = document.createElement('script');
+          s.src = 'https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js';
+          s.onload = function () { resolve(window.jsQR || null); };
+          s.onerror = function () { resolve(null); };
+          document.head.appendChild(s);
+        });
+      }
+
+      function stopQrScanner() {
+        if (qrRaf) { cancelAnimationFrame(qrRaf); qrRaf = 0; }
+        if (qrStream) {
+          qrStream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} });
+          qrStream = null;
+        }
+        if (qrVideo) qrVideo.srcObject = null;
+        if (qrModal) qrModal.classList.remove('is-open');
+      }
+
+      function onQrDecoded(rawText) {
+        stopQrScanner();
+        var inp = document.getElementById('manual-code-inp');
+        if (inp) inp.value = rawText;
+        showToast('QR Code terbaca! Memverifikasi...');
+        handleManualVerify();
+      }
+
+      function scanVideoFrame() {
+        if (!qrStream || !qrVideo || qrVideo.readyState < 2) {
+          qrRaf = requestAnimationFrame(scanVideoFrame);
+          return;
+        }
+        if (qrDetector) {
+          qrDetector.detect(qrVideo).then(function (codes) {
+            if (codes && codes.length && codes[0].rawValue) {
+              onQrDecoded(codes[0].rawValue);
+            } else if (qrStream) {
+              qrRaf = requestAnimationFrame(scanVideoFrame);
+            }
+          }).catch(function () {
+            if (qrStream) qrRaf = requestAnimationFrame(scanVideoFrame);
+          });
+          return;
+        }
+        if (window.jsQR && qrVideo.videoWidth > 0) {
+          qrCanvas.width = qrVideo.videoWidth;
+          qrCanvas.height = qrVideo.videoHeight;
+          qrCtx.drawImage(qrVideo, 0, 0, qrCanvas.width, qrCanvas.height);
+          var imgData = qrCtx.getImageData(0, 0, qrCanvas.width, qrCanvas.height);
+          var code = window.jsQR(imgData.data, imgData.width, imgData.height, { inversionAttempts: 'dontInvert' });
+          if (code && code.data) { onQrDecoded(code.data); return; }
+        }
+        qrRaf = requestAnimationFrame(scanVideoFrame);
+      }
+
+      async function openQrScanner() {
+        if (!qrModal) return;
+        qrModal.classList.add('is-open');
+        qrStatus.textContent = 'Meminta izin kamera...';
+        if ('BarcodeDetector' in window) {
+          try { qrDetector = new window.BarcodeDetector({ formats: ['qr_code'] }); } catch (e) { qrDetector = null; }
+        }
+        if (!qrDetector) await ensureJsQR();
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          qrStatus.textContent = 'Kamera tidak didukung di browser ini. Gunakan tombol Pilih Gambar QR.';
+          return;
+        }
+        try {
+          qrStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' } }, audio: false });
+          qrVideo.srcObject = qrStream;
+          await qrVideo.play();
+          qrStatus.textContent = 'Arahkan kamera ke QR Code pada Berita Acara...';
+          qrRaf = requestAnimationFrame(scanVideoFrame);
+        } catch (err) {
+          qrStatus.textContent = 'Izin kamera ditolak atau kamera tidak tersedia. Anda dapat memilih foto QR di bawah.';
+        }
+      }
+
+      document.getElementById('btn-open-scanner').addEventListener('click', openQrScanner);
+      document.getElementById('btn-close-scanner').addEventListener('click', stopQrScanner);
+      document.getElementById('btn-cancel-scanner').addEventListener('click', stopQrScanner);
+      qrModal.addEventListener('click', function (e) { if (e.target === qrModal) stopQrScanner(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && qrModal.classList.contains('is-open')) stopQrScanner(); });
+
+      document.getElementById('qr-file-inp').addEventListener('change', async function (e) {
+        var file = e.target.files && e.target.files[0];
+        e.target.value = '';
+        if (!file) return;
+        qrStatus.textContent = 'Membaca QR Code dari gambar...';
+        var url = URL.createObjectURL(file);
+        var img = new Image();
+        img.onload = async function () {
+          URL.revokeObjectURL(url);
+          if (qrDetector) {
+            try {
+              var codes = await qrDetector.detect(img);
+              if (codes && codes.length && codes[0].rawValue) { onQrDecoded(codes[0].rawValue); return; }
+            } catch (err) {}
+          }
+          var decoder = await ensureJsQR();
+          if (decoder) {
+            qrCanvas.width = img.naturalWidth;
+            qrCanvas.height = img.naturalHeight;
+            qrCtx.drawImage(img, 0, 0);
+            var data = qrCtx.getImageData(0, 0, qrCanvas.width, qrCanvas.height);
+            var res = decoder(data.data, data.width, data.height);
+            if (res && res.data) { onQrDecoded(res.data); return; }
+          }
+          qrStatus.textContent = 'QR Code tidak terdeteksi pada gambar tersebut. Coba foto lebih jelas.';
+        };
+        img.onerror = function () {
+          URL.revokeObjectURL(url);
+          qrStatus.textContent = 'Gagal memuat gambar QR.';
+        };
+        img.src = url;
       });
       document.getElementById('btn-load-demo').addEventListener('click', function () {
         var sample = {
